@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flower Gallery</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/css.css">
+</head>
+<header>
+    <table style="background-color: #9ea26c;;"  width="100%"  border ="5">
+       <tr>
+   <td ><a href="home.html">HOME</a></td>
+   <td><a href="about.html">ABOUT </a></td>
+   <td><a href="GALLARY.html">GALLARY</a></td>
+   <td><a href="contact.html">CONTACT</a></td>
+   <td><a href="login.html">LOGIN</a></td>
+      </tr>
+   </table>
+   </header>
+<body>
+    <header>
+        <h1> Flower Gallery </h1>
+        <p>Explore the beauty of different flowers</p>
+    </header>
+
+    <main class="" id="gallery">
+        <!-- الصور سيتم إضافتها تلقائيًا بواسطة JS -->
+    </main>
+
+    <footer>
+        <p>© 2025 Flower Gallery</p>
+    </footer>
+
+    <script>
+        // مصفوفة أسماء الصور (يمكنك إضافة أي صورة جديدة هنا)
+        const flowers = [
+            { src: img="../images/Screenshot_٢٠٢٥٠٩٠٩-٢٢٥٢٥١_Gallery.jpg", name: 'Sunflower' },
+            { src: img="../images/Screenshot_٢٠٢٥٠٩٠٩-٢٢٥٤٤٣_Gallery.jpg", name: 'Red Rose' },
+            { src: img="../images/e786c45aa5c134f66ee90293bc7fe9b9.jpg", name: 'Tulip' },
+           
+        ];
+
+        const gallery = document.getElementById('gallery');
+
+        flowers.forEach(flower => {
+            const div = document.createElement('div');
+            div.className = 'gallery-item';
+            div.innerHTML = `
+                <img src="${flower.src}" alt="${flower.name}">
+                <h3>${flower.name}</h3>
+            `;
+            gallery.appendChild(div);
+        });
+    </script>
+</body>
+</html>
+
